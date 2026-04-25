@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixed Conditionals — Смешанные типы условий</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .conditional-card {
+            background: white;
+            border-left: 5px solid #3b82f6;
+            margin-bottom: 1.5rem;
+        }
+        .formula {
+            background: #eff6ff;
+            padding: 12px;
+            border-radius: 8px;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            color: #1d4ed8;
+            display: block;
+            margin: 10px 0;
+            border: 1px solid #dbeafe;
+        }
+        .example-box {
+            border-left: 3px solid #e2e8f0;
+            padding-left: 1rem;
+            margin: 1rem 0;
+        }
+        .quiz-item {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 1.25rem;
+            border-radius: 0.75rem;
+            margin-bottom: 1rem;
+        }
+        .answer-hidden {
+            display: none;
+        }
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        h2 { border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; }
+    </style>
+    <script>
+        function toggleAnswer(id) {
+            const el = document.getElementById(id);
+            const btn = document.getElementById('btn-' + id);
+            if (el.classList.contains('answer-hidden')) {
+                el.classList.remove('answer-hidden');
+                btn.textContent = 'Скрыть ответ';
+            } else {
+                el.classList.add('answer-hidden');
+                btn.textContent = 'Показать ответ';
+            }
+        }
+    </script>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <header class="text-center mb-10">
+            <img src="https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_69e9cb7129b91a1db8224157_69e9cd0d65a13d52833f8da1/scale_2400" 
+                 alt="Mixed Conditionals Banner" 
+                 class="w-full rounded-xl shadow-lg mb-6 border border-gray-200">
+            
+            <h1 class="text-3xl md:text-4xl font-extrabold mb-4 text-slate-800">Смешанные условные предложения</h1>
+            
+            <a href="https://rutube.ru/video/7b54484901643871d719bb4952798f4b/?utm_source=embed&utm_medium=referral&utm_campaign=logo&utm_content=7b54484901643871d719bb4952798f4b&utm_term=yastatic.net&t=107" 
+               target="_blank" 
+               class="inline-flex items-center px-6 py-3 bg-red-600 text-white rounded-full font-semibold hover:bg-red-700 transition duration-300">
+                <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168l4.74 3.555a1 1 0 010 1.594l-4.74 3.555A1 1 0 018 15.059V7.941a1 1 0 011.555-.832z"/></svg>
+                Смотреть видео по теме
+            </a>
+        </header>
+
+        <!-- ТЕОРИЯ (СЛОВО В СЛОВО) -->
+        <section class="mb-12 space-y-6">
+            <div class="bg-white p-6 rounded-lg border border-slate-200 shadow-sm">
+                <p class="text-lg mb-4">В <strong>Mixed Conditional</strong> условие и следствие относятся к разным временным отрезкам.</p>
+                <p class="mb-4">Существует три основных разновидности Mixed Conditional:</p>
+                <ul class="list-disc list-inside space-y-1 font-semibold text-blue-800">
+                    <li>Third Conditional + Second Conditional;</li>
+                    <li>Second Conditional + Third Conditional;</li>
+                    <li>Second Conditional + First Conditional.</li>
+                </ul>
+            </div>
+
+            <div class="conditional-card p-6 rounded-lg shadow-sm border-l-blue-600">
+                <h3 class="text-xl font-bold text-blue-800 mb-2">Third Conditional + Second Conditional</h3>
+                <p class="mb-4 text-slate-700">В таких предложениях <strong>if clause</strong> описывает прошедшее время, а <strong>main clause</strong> — настоящее или будущее.</p>
+                
+                <div class="formula">
+                    If + Past Perfect, ... would / might / could + Infinitive
+                </div>
+
+                <p class="mt-4 text-slate-700">Вот примеры предложений, в которых сочетаются Third Conditional и Second Conditional. В них условие относится к прошлому, а последствие — к настоящему:</p>
+                
+                <div class="example-box">
+                    <p>• <strong>If you had prepared everything yesterday, you wouldn’t be in a hurry right now.</strong> — Если бы вы всё подготовили вчера, то сейчас бы не торопились.</p>
+                    <p class="mt-2">• <strong>He wouldn’t be so mad if I had told him the truth.</strong> — Он не был бы так зол (сейчас), если бы я сказала ему правду (некоторое время назад).</p>
+                </div>
+
+                <p class="mt-4 text-slate-700">Последствие может относиться и к будущему времени:</p>
+                <div class="example-box">
+                    <p>• <strong>If I hadn’t failed exams, mom would take me to Paris with her next summer.</strong> — Если бы я не завалил экзамены, мама взяла бы меня с собой в Париж следующим летом.</p>
+                    <p class="mt-2">• <strong>If she hadn’t broken up with him, they would join us for a double date tomorrow.</strong> — Если бы она не бросила его, они бы пошли с нами на двойное свидание завтра.</p>
+                </div>
+            </div>
+
+            <div class="conditional-card p-6 rounded-lg shadow-sm border-l-green-600">
+                <h3 class="text-xl font-bold text-green-800 mb-2">Second Conditional + Third Conditional</h3>
+                <p class="mb-4 text-slate-700">Мы используем этот тип Conditionals, если следствие относится к прошлому, а условие невозможно отнести к конкретному времени. В этом случае в <strong>if clause</strong> мы употребляем глагол в <strong>Past Simple</strong>, а в <strong>main clause</strong> — сочетание <strong>would have + Past Participle</strong>.</p>
+                
+                <div class="formula" style="background:#f0fdf4; color:#166534; border-color:#dcfce7;">
+                    If + Past Simple, ... would have + V3
+                </div>
+
+                <p class="mt-4">Например:</p>
+                <div class="example-box">
+                    <p>• <strong>If I were (generally) better at cooking, I would have enjoyed living alone more.</strong> — Если бы я лучше готовил, я бы больше наслаждался жизнью в одиночестве.</p>
+                    <p class="mt-2">• <strong>If my brother weren’t so distracted (all the time), he wouldn’t have gotten into that terrible accident.</strong> — Если бы мой брат не был таким рассеянным, он бы не попал в ту ужасную аварию.</p>
+                </div>
+            </div>
+
+            <div class="conditional-card p-6 rounded-lg shadow-sm border-l-orange-600">
+                <h3 class="text-xl font-bold text-orange-800 mb-2">Second Conditional + First Conditional</h3>
+                <p class="mb-4 text-slate-700">Если условие относится к прошлому, а результат — к будущему, мы можем использовать такую английскую конструкцию с <strong>if</strong>:</p>
+                
+                <ul class="list-disc list-inside mb-4 text-slate-700">
+                    <li><strong>Past Simple</strong> в if clause;</li>
+                    <li><strong>Future Simple</strong> в main clause.</li>
+                </ul>
+
+                <p class="mt-4">Несколько примеров для закрепления условных конструкций:</p>
+                <div class="example-box">
+                    <p>• <strong>If his phone battery died, he won’t call you until he gets home.</strong> — Если у него разрядился телефон, он не позвонит тебе, пока не доберется домой.</p>
+                    <p class="mt-2">• <strong>If I left my keys at the office, I’ll have to go all the way back.</strong> — Если я оставила ключи в офисе, мне придется возвращаться.</p>
+                    <p class="mt-2">• <strong>If he brought his lunch with him, he won’t join us at the cafe.</strong> — Если он взял обед с собой, то не пойдет с нами в кафе.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРАКТИКА -->
+        <h2 class="text-2xl font-bold mb-6 text-slate-800">Практические задания</h2>
+
+        <!-- Практика 1 -->
+        <section class="mb-8">
+            <h3 class="text-xl font-bold mb-4 text-slate-700">Задание 1: Раскройте скобки</h3>
+            <div class="quiz-item">
+                <p>1. If I ________ (not / eat) so much at lunch, I wouldn't feel so sleepy now.</p>
+                <button id="btn-p1-1" onclick="toggleAnswer('p1-1')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p1-1" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>hadn't eaten</strong></div>
+            </div>
+            <div class="quiz-item">
+                <p>2. If she ________ (be) more careful, she wouldn't have lost her passport yesterday.</p>
+                <button id="btn-p1-2" onclick="toggleAnswer('p1-2')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p1-2" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>were</strong></div>
+            </div>
+            <div class="quiz-item">
+                <p>3. If they ________ (not / miss) the flight, they would be in Paris by now.</p>
+                <button id="btn-p1-3" onclick="toggleAnswer('p1-3')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p1-3" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>hadn't missed</strong></div>
+            </div>
+            <div class="quiz-item">
+                <p>4. If he ________ (study) harder last year, he would have a better job now.</p>
+                <button id="btn-p1-4" onclick="toggleAnswer('p1-4')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p1-4" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>had studied</strong></div>
+            </div>
+            <div class="quiz-item">
+                <p>5. If I ________ (know) French, I would have translated that letter for you yesterday.</p>
+                <button id="btn-p1-5" onclick="toggleAnswer('p1-5')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p1-5" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>knew</strong></div>
+            </div>
+        </section>
+
+        <!-- Практика 2 -->
+        <section class="mb-8">
+            <h3 class="text-xl font-bold mb-4 text-slate-700">Задание 2: Выберите правильную форму</h3>
+            <div class="quiz-item">
+                <p class="mb-2">1. If you _______ the report earlier, we wouldn't be working now.</p>
+                <p class="text-sm text-slate-500 italic">a) finished | b) had finished</p>
+                <button id="btn-p2-1" onclick="toggleAnswer('p2-1')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p2-1" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>b) had finished</strong></div>
+            </div>
+            <div class="quiz-item">
+                <p class="mb-2">2. If he _______ taller, he would have joined the team last year.</p>
+                <p class="text-sm text-slate-500 italic">a) were | b) had been</p>
+                <button id="btn-p2-2" onclick="toggleAnswer('p2-2')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p2-2" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>a) were</strong></div>
+            </div>
+            <div class="quiz-item">
+                <p class="mb-2">3. If I _______ my charger, my phone wouldn't be dead now.</p>
+                <p class="text-sm text-slate-500 italic">a) brought | b) had brought</p>
+                <button id="btn-p2-3" onclick="toggleAnswer('p2-3')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p2-3" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>b) had brought</strong></div>
+            </div>
+            <div class="quiz-item">
+                <p class="mb-2">4. If it _______ last night, the ground will be wet today.</p>
+                <p class="text-sm text-slate-500 italic">a) rained | b) had rained</p>
+                <button id="btn-p2-4" onclick="toggleAnswer('p2-4')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p2-4" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>a) rained</strong></div>
+            </div>
+            <div class="quiz-item">
+                <p class="mb-2">5. If she _______ more experience, she would have got the job.</p>
+                <p class="text-sm text-slate-500 italic">a) had | b) had had</p>
+                <button id="btn-p2-5" onclick="toggleAnswer('p2-5')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p2-5" class="answer-hidden mt-2 p-3 bg-blue-50 text-blue-900 rounded">Ответ: <strong>a) had</strong></div>
+            </div>
+        </section>
+
+        <!-- Словарь -->
+        <section class="bg-amber-50 p-6 rounded-lg border border-amber-200 mb-8">
+            <h3 class="text-xl font-bold mb-4 text-amber-900">Полезный словарик для перевода</h3>
+            <div class="vocab-grid text-sm">
+                <div><span class="font-bold text-amber-700">In advance</span> — заранее</div>
+                <div><span class="font-bold text-amber-700">Make a mistake</span> — ошибаться</div>
+                <div><span class="font-bold text-amber-700">Locksmith</span> — слесарь</div>
+                <div><span class="font-bold text-amber-700">Forgotten</span> — забытый</div>
+                <div><span class="font-bold text-amber-700">Umbrella</span> — зонтик</div>
+                <div><span class="font-bold text-amber-700">Smarter</span> — умнее</div>
+                <div><span class="font-bold text-amber-700">Wet</span> — мокрый</div>
+                <div><span class="font-bold text-amber-700">Key</span> — ключ</div>
+            </div>
+        </section>
+
+        <!-- Практика 3 -->
+        <section class="mb-10">
+            <h3 class="text-xl font-bold mb-6 text-slate-800">Задание 3: Переведите на английский</h3>
+            <div class="quiz-item">
+                <p>1. Если бы я не забыл зонтик дома, я бы не был сейчас таким мокрым.</p>
+                <button id="btn-p3-1" onclick="toggleAnswer('p3-1')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p3-1" class="answer-hidden mt-2 p-3 bg-green-50 text-green-900 rounded italic">If I <strong>hadn't forgotten</strong> my umbrella, I <strong>wouldn't be</strong> so wet now.</div>
+            </div>
+            <div class="quiz-item">
+                <p>2. Если бы он был умнее, он бы не совершил ту ошибку вчера.</p>
+                <button id="btn-p3-2" onclick="toggleAnswer('p3-2')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p3-2" class="answer-hidden mt-2 p-3 bg-green-50 text-green-900 rounded italic">If he <strong>were</strong> smarter, he <strong>wouldn't have made</strong> that mistake yesterday.</div>
+            </div>
+            <div class="quiz-item">
+                <p>3. Если она опоздала на поезд, она приедет на следующем.</p>
+                <button id="btn-p3-3" onclick="toggleAnswer('p3-3')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p3-3" class="answer-hidden mt-2 p-3 bg-green-50 text-green-900 rounded italic">If she <strong>missed</strong> the train, she <strong>will come</strong> on the next one.</div>
+            </div>
+            <div class="quiz-item">
+                <p>4. Если бы мы купили билеты заранее, мы бы сейчас были в театре.</p>
+                <button id="btn-p3-4" onclick="toggleAnswer('p3-4')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p3-4" class="answer-hidden mt-2 p-3 bg-green-50 text-green-900 rounded italic">If we <strong>had bought</strong> tickets in advance, we <strong>would be</strong> in the theatre now.</div>
+            </div>
+            <div class="quiz-item">
+                <p>5. Если бы я не потерял ключи, мне бы не пришлось вчера вызывать слесаря.</p>
+                <button id="btn-p3-5" onclick="toggleAnswer('p3-5')" class="text-blue-600 text-sm font-semibold mt-2 underline">Показать ответ</button>
+                <div id="p3-5" class="answer-hidden mt-2 p-3 bg-green-50 text-green-900 rounded italic">If I <strong>hadn't lost</strong> my keys, I <strong>wouldn't have had</strong> to call a locksmith yesterday.</div>
+            </div>
+        </section>
+
+        <footer class="text-center text-slate-500 pb-10">
+            <p>Практика окончена! Удачи в изучении английского языка.</p>
+        </footer>
+    </div>
+</body>
+</html>
